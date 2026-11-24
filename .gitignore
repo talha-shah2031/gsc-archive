@@ -12,12 +12,10 @@ dist
 dist-ssr
 *.local
 .env.json
-.env
 *.pem
 src-tauri/target
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -26,3 +24,4 @@ src-tauri/target
 *.njsproj
 *.sln
 *.sw?
+config.bat
